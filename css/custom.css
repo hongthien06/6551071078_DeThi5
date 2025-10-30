@@ -1,0 +1,142 @@
+.sec-banner {
+  box-sizing: border-box;
+}
+.sec-banner__list {
+  display: flex;
+  justify-content: space-between;
+}
+.sec-banner__item {
+  width: 32%;
+  border: 1px solid #ddd;
+}
+.sec-banner__item--img {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  position: relative;
+}
+.sec-banner__item--img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sec-banner__item--desc {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sec-banner__item--desc h3 {
+  color: #000;
+  font-weight: 600;
+}
+.sec-banner .sec-banner__btn {
+  background-color: rgb(174, 9, 9);
+  color: #fff;
+  padding: 5px 12px;
+  display: block;
+  margin: 20px auto 0;
+  cursor: pointer;
+}
+
+.sec-content h1 {
+  text-align: center;
+  color: #000;
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.sec-content form {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 0;
+}
+.sec-content input[type="text"] {
+  padding-left: 60px !important;
+}
+.sec-content input[type="text"],
+.sec-content select,
+.sec-content textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #c4c4c4;
+  font-size: 15px;
+  color: #000;
+  background-color: #fff;
+}
+.sec-content select {
+  border: 1px solid #363636;
+}
+.sec-content input::placeholder,
+.sec-content textarea::placeholder {
+  color: #afaeae;
+}
+
+.sec-content div {
+  margin-bottom: 15px;
+}
+
+.sec-content label {
+  color: #5a5a5a;
+  font-size: 15px;
+  display: block;
+  margin-bottom: -10px;
+}
+
+.sec-content input[type="radio"] {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.sec-content .radio-option {
+  margin-bottom: 8px;
+}
+
+.sec-content .radio-option label {
+  display: inline;
+  margin-bottom: 0;
+  color: #5a5a5a;
+}
+
+.sec-content select {
+  cursor: pointer;
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+}
+
+.sec-content textarea {
+  resize: vertical;
+  min-height: 180px;
+  font-family: Arial, sans-serif;
+}
+
+.sec-content button {
+  width: 100%;
+  padding: 18px;
+  background-color: #222222;
+  color: white;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border-radius: 50px;
+}
+
+.sec-content button:hover {
+  background-color: #1a1a1a;
+}
+.sec-content__email {
+  position: relative;
+}
+.sec-content__email img {
+  width: 22px;
+  height: 17px;
+  position: absolute;
+  top: 17px;
+  left: 20px;
+}
